@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>人生一串 · 炭火烧烤整理</title>
+    <style>
+      @font-face {
+        font-family: "GameDisplay";
+        src: url("./assets/fonts/game-display.ttf?v=17") format("truetype");
+        font-weight: 100 900;
+        font-style: normal;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        -webkit-tap-highlight-color: transparent;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #14100d;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      }
+      #game-stage {
+        position: relative;
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at 50% 35%, #2b1d14 0%, #120d0a 75%);
+      }
+      canvas {
+        display: block;
+        touch-action: none;
+        box-shadow: 0 24px 72px rgba(0, 0, 0, 0.72);
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-B7dZY_lu.js"></script>
+  </head>
+  <body>
+    <div id="game-stage">
+      <canvas id="game-canvas"></canvas>
+    </div>
+  </body>
+</html>
